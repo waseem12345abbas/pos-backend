@@ -1,0 +1,55 @@
+# Build folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# ASP.NET publish output
+publish/
+
+# Environment files
+.env
+
+# SQLite database files (if later used)
+*.db
+*.db-shm
+*.db-wal
+
+# SQL Server local db
+*.mdf
+*.ldf
+
+# NuGet packages
+*.nupkg
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+tmp/
+temp/
+
+# Coverage reports
+coverage/
+TestResults/
+
+# Secrets
+secrets.json
+appsettings.Development.json
